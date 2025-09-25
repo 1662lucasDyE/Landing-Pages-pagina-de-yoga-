@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZenTime - Landing</title>
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Anime.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+  <style>
+    .hidden { display: none; }
+  </style>
+  
+</head>
+
+<body class="bg-gradient-to-b from-blue-50 to-white text-gray-800">
+    <!-- Header -->
+    <header class="flex justify-between items-center p-6">
+        <h1 class="text-2xl font-bold text-blue-600">ZenTime</h1>
+        <nav>
+          <ul class="flex gap-6 demo ">
+            <li><a href="#features" class="hover:text-blue-600 ">Características</a></li>
+            <li><a href="#screenshots" class="hover:text-blue-600 ">App</a></li>
+            <li><a href="#testimonios" class="hover:text-blue-600 ">Opiniones</a></li>
+          </ul>
+        </nav>
+      </header>
+  
+    <section class="text-center text-white py-20 bg-blue-100 bg-[url('https://www.dabur.com/Blogs/Doshas/Importance%20and%20Benefits%20of%20Yoga%201020x450.jpg')] bg-cover bg-center">
+        <div class="centerd square-grid">
+          <h2 class="text-xl texto-hola  text-white"id="animacio">paz y relajar</h2>
+        </div>
+        <p class="text-lg mb-6 hero-subtitle">
+          ZenTime es la app de meditación que te ayuda a reducir el estrés y mejorar tu bienestar.
+        </p>
+        <div class="flex justify-center gap-4 hero-buttons">
+          <a href="#" class="bg-blue-600 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700">Descargar iOS</a>
+          <a href="#" class="bg-gray-800 text-white px-6 py-3 rounded-lg shadow hover:bg-gray-900">Descargar Android</a>
+        </div>
+      </section>  
+
+       <!-- Features -->
+  <section id="features" class="py-16 px-6 max-w-5xl mx-auto text-center">
+    <h3 class="text-3xl font-semibold mb-10">Características principales</h3>
+    <div class="grid md:grid-cols-3 gap-10 ">
+      <div class="p-6 shadow-lg rounded-xl  card transform rounded-xl " >
+        <h4 class="text-xl font-bold mb-2">Sesiones guiadas</h4>
+        <p>Elige entre cientos de meditaciones para relajarte en cualquier momento.</p>
+      </div>
+      <div class="p-6 shadow-lg rounded-xl card">
+        <h4 class="text-xl font-bold mb-2 ">Recordatorios diarios</h4>
+        <p>No olvides tomarte un respiro: la app te ayuda a crear el hábito.</p>
+      </div>
+      <div class="p-6 shadow-lg rounded-xl card " >
+        <h4 class="text-xl font-bold mb-2">Modo offline</h4>
+        <p>Accede a tus meditaciones favoritas sin conexión.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- formulario -->
+ <section class="max-w-lg mx-auto bg-white p-8 rounded-2xl shadow-md">
+  <h2 class="text-2xl font-bold mb-6 text-center">contactanos </h2>
+  <form action="#" method="post" class="space-y-4">
+    <!-- Nombre -->
+     <div>
+        <label for="Nombre" class="block text-sm font-medium text-gray-700">Nombre</label>
+        <input type="text" id="Nombre" name="Nombre" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500" 
+        placeholder="Tu nombre" required>
+     </div>
+     <!-- Email -->
+    <div>
+      <label for="email" class="block text-sm font-medium text-gray-700">Correo electrónico</label>
+      <input type="email" id="email" name="email" 
+             class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500" 
+             placeholder="ejemplo@email.com" required>
+    </div>
+     <!-- mensaje -->
+      <div>
+        <label for="mensaje" class="block text-sm font-medium text-gray-700">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" 
+        class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500" 
+        placeholder="Escribe tu mensaje aquí..." required></textarea>
+      </div>
+       <!-- Botón -->
+    <button type="submit" 
+    class="w-full bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg shadow hover:bg-blue-700 focus:ring-2 focus:ring-blue-500">
+Enviar
+</button>
+  </form>
+ </section>
+
+<!-- Testimonios -->
+<section id="testimonios" class="py-16 px-6 max-w-4xl mx-auto text-center">
+    <h3 class="text-3xl font-semibold mb-10">Lo que dicen nuestros usuarios</h3>
+    
+    <div class="testimonio">
+      <blockquote class="italic mb-6">"ZenTime cambió mi rutina, ahora medito todos los días y me siento con más energía."</blockquote>
+      <cite class="block font-bold">– María G.</cite>
+    </div>
+  
+    <div class="testimonio hidden">
+      <blockquote class="italic mb-6">"Con solo 10 minutos al día siento menos estrés y más claridad mental."</blockquote>
+      <cite class="block font-bold">– Juan P.</cite>
+    </div>
+  
+    <div class="testimonio hidden">
+      <blockquote class="italic mb-6">"Me ayudó a dormir mejor, ahora es parte de mi rutina nocturna."</blockquote>
+      <cite class="block font-bold">– Laura S.</cite>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-6 text-center">
+    <p>&copy; 2025 ZenTime. Todos los derechos reservados.</p>
+  </footer>
+
+<!-- Script de animaciones -->
+<script>
+    // Animación de cards
+    anime({
+targets:'.demo',
+ translateX: [-40,],
+  loop: false,
+   easing: 'easeOutExpo',
+
+ 
+    });
+
+    anime({
+      targets: '.card',
+      translateY: [-30, 0],
+      scale: 1,
+      opacity: [0, 1],
+      delay: 200,
+      duration: 1100,
+      easing: 'easeOutExpo',
+    });
+  
+    // Animación de título
+    anime({
+      targets: '.texto-hola',
+      translateY: [-30, 0],
+      scale: 1,
+      opacity: [0, 1],
+      delay: 400,
+      duration: 1200,
+      easing: 'easeOutExpo',
+    });
+  
+    // Animar subtítulo
+    anime({
+      targets: '.hero-subtitle',
+      translateY: [30, 0],
+      opacity: [0, 1],
+      delay: 400,
+      duration: 1200,
+      easing: 'easeOutExpo',
+    });
+  
+    // Animar botones con stagger
+    anime({
+      targets: '.hero-buttons a',
+      scale: [0.8, 1],
+      opacity: [0, 1],
+      delay: anime.stagger(200, { start: 800 }),
+      duration: 1000,
+      easing: 'easeOutElastic(1, .6)',
+    });
+    //  animacion de testimonios
+    const testimonios = document.querySelectorAll(".testimonio");
+    let index = 0;
+  
+    function mostrarTestimonio(nuevoIndex) {
+      testimonios.forEach((t) => t.classList.add("hidden"));
+  
+      const actual = testimonios[nuevoIndex];
+      actual.classList.remove("hidden");
+  
+      anime({
+        targets: actual,
+        opacity: [0, 1],
+        translateY: [30, 0],
+        duration: 1000,
+        easing: "easeOutExpo"
+      });
+    }
+  
+    setInterval(() => {
+      index = (index + 1) % testimonios.length;
+      mostrarTestimonio(index);
+    }, 4000);
+  
+    // Mostrar el primero al inicio
+    mostrarTestimonio(index);
+  </script>
+  
+</body>
+</html>
